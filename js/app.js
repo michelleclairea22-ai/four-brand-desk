@@ -9,6 +9,16 @@
   // ---------- month model ----------
   function monthLabel(m) { const [y, mo] = m.split('-').map(Number); return `${D.monthNames[mo - 1]} ${y}`; }
   function allMonths() { return [...new Set([...Object.keys(window.MONTHS || {}), ...Store.localMonths()])].sort(); }
+  // Month picker: Januari–Disember tahun semasa (ikut new Date()), + bulan lepas yang ada data/skeleton (cth Okt–Dis 2026),
+  // + bulan tahun lain yang ada data file. Bertukar tahun sendiri bila tahun bertukar.
+  function pickerMonths() {
+    const y = String(new Date().getFullYear());
+    const set = new Set();
+    for (let i = 1; i <= 12; i++) set.add(`${y}-${String(i).padStart(2, '0')}`);
+    for (const m of allMonths()) if (m < `${y}-01` || (window.MONTHS || {})[m]) set.add(m);
+    if (S.month) set.add(S.month);
+    return [...set].sort();
+  }
   function skeleton(m) {
     const posts = [];
     for (let d = 1; d <= Cal.daysIn(m); d++) for (const b of B)
@@ -17,12 +27,13 @@
   }
   function loadMonth(m) {
     const file = (window.MONTHS || {})[m];
-    const src = file || Store.get(m, 'skeleton', null) || skeleton(m);
+    const local = Store.get(m, 'skeleton', null);
+    const src = file || local || skeleton(m);
     const posts = src.posts.map(p => ({ ...p, id: `${p.date}-${p.brand}` }))
       .sort((a, b) => a.date.localeCompare(b.date) || B.findIndex(x => x.key === a.brand) - B.findIndex(x => x.key === b.brand));
     const cnt = {};
     posts.forEach(p => { cnt[p.brand] = (cnt[p.brand] || 0) + 1; p.num = cnt[p.brand]; p.day = +p.date.slice(8); });
-    M = { key: m, label: src.label || monthLabel(m), isLocal: !file, posts, byId: Object.fromEntries(posts.map(p => [p.id, p])) };
+    M = { key: m, label: src.label || monthLabel(m), isLocal: !file, missing: !file && !local, posts, byId: Object.fromEntries(posts.map(p => [p.id, p])) };
   }
   function saveSkeletonField(id, field, value) {
     const sk = Store.get(M.key, 'skeleton', null); if (!sk) return;
@@ -80,8 +91,8 @@
   // ---------- header ----------
   function renderHeader() {
     const sel = $('#monthSelect');
-    sel.innerHTML = allMonths().map(m => `<option value="${m}" ${m === M.key ? 'selected' : ''}>${monthLabel(m)}${(window.MONTHS || {})[m] ? '' : ' (local)'}</option>`).join('');
-    $('#monthLabel').textContent = `${M.label} workspace${M.isLocal ? ' · skeleton localStorage (belum ada data file)' : ''}`;
+    sel.innerHTML = pickerMonths().map(m => `<option value="${m}" ${m === M.key ? 'selected' : ''}>${monthLabel(m)}${(window.MONTHS || {})[m] ? '' : Store.get(m, 'skeleton', null) ? ' (local)' : ' (belum ada data)'}</option>`).join('');
+    $('#monthLabel').textContent = `${M.label} workspace${M.missing ? ' · belum ada data' : M.isLocal ? ' · skeleton localStorage (belum ada data file)' : ''}`;
     $('#heroBar').innerHTML = `<b>${esc(M.label)}</b> · ${M.posts.length} post · ${B.length} brand · ${Cal.weeks(M.key).map(w => `W${w.n} ${w.start}–${w.end}`).join(' · ')}`;
     $('#navLegend').innerHTML = B.map(b => `<div class="legend" style="--c:${b.color}"><i></i>${esc(b.name)}<small>${b.times.join(' & ')}</small></div>`).join('');
     // bell
@@ -106,6 +117,7 @@
         <label>Tarikh <input type="date" id="focusDate" value="${fd}" min="${Cal.dateStr(M.key, 1)}" max="${Cal.dateStr(M.key, Cal.daysIn(M.key))}"></label>
         <span class="muted">${fd === Cal.todayStr() ? 'Hari ini' : 'Tarikh dipilih'} · Week ${wk + 1}</span>
       </div>
+      ${M.missing ? '<div class="notice">Belum ada data untuk ' + esc(M.label) + '. Fail <code>data/' + M.key + '.js</code> belum ada — bulan ni kosong buat masa ini (bukan ralat).</div>' : ''}
       <h3 class="sec">Idea hari ni · ${fmtDate(fd, true)}</h3>
       <div class="idea-grid">${todays.map(p => `
         <article class="card idea-card" data-open="${p.id}" style="--c:${BK[p.brand].color}">
@@ -147,7 +159,7 @@
       <div class="btn-row">${weeks.map((x, i) => `<button class="seg ${i === S.week ? 'on' : ''}" data-week="${i}">Week ${x.n}<small>${x.start}–${x.end} ${mshort} · ${D.dayShort[Cal.parse(Cal.dateStr(M.key, x.start)).getDay()]}–${D.dayShort[Cal.parse(Cal.dateStr(M.key, x.end)).getDay()]}</small></button>`).join('')}</div>
       <div class="btn-row">${B.map(b => `<button class="seg brand ${S.brand === b.key ? 'on' : ''}" data-brand="${b.key}" style="--c:${b.color}">${esc(b.name)}</button>`).join('')}
         <span class="tiny muted">${S.brand ? 'Klik brand sama sekali lagi untuk tunjuk semua brand' : 'Menunjukkan semua brand'}</span></div>
-      ${M.isLocal ? '<div class="notice">Bulan ni skeleton localStorage: isi idea/hook/format terus dalam kad. Bila data file <code>data/' + M.key + '.js</code> ditambah, data file akan diguna.</div>' : ''}
+      ${M.missing ? '<div class="notice">Belum ada data untuk ' + esc(M.label) + '. Fail <code>data/' + M.key + '.js</code> belum ada — bulan ni kosong buat masa ini (bukan ralat). Kad di bawah kosong; boleh isi guna skeleton atau tambah data file.</div>' : M.isLocal ? '<div class="notice">Bulan ni skeleton localStorage: isi idea/hook/format terus dalam kad. Bila data file <code>data/' + M.key + '.js</code> ditambah, data file akan diguna.</div>' : ''}
       ${days.map(ds => `<h3 class="dayhead">${fmtDate(ds, true)}</h3><div class="plan-grid">${posts.filter(p => p.date === ds).map(planCard).join('')}</div>`).join('')}`;
   }
   function planCard(p) {
@@ -275,10 +287,11 @@
 
   // ---------- init ----------
   applyTheme(Store.getGlobal('theme', 'dark'));
-  const months = allMonths(); const cur = Cal.todayStr().slice(0, 7); const last = Store.getGlobal('lastMonth', null);
-  if (!months.length) { Store.set(cur, 'skeleton', skeleton(cur)); months.push(cur); }
+  const cur = Cal.todayStr().slice(0, 7);
   const params = new URLSearchParams(location.search);
   if (params.get('view')) S.view = params.get('view');
-  const start = params.get('month') && months.includes(params.get('month')) ? params.get('month') : months.includes(cur) ? cur : months.includes(last) ? last : months[months.length - 1];
+  // Default: bulan semasa. ?month=YYYY-MM boleh buka mana-mana bulan sah (bulan tanpa data = empty state).
+  const pm = params.get('month');
+  const start = pm && /^\d{4}-(0[1-9]|1[0-2])$/.test(pm) ? pm : cur;
   switchMonth(start);
 })();
