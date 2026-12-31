@@ -53,6 +53,18 @@
 <script src="data/2026-10.js"></script>
 <script src="data/2026-11.js"></script>
 <script src="data/2026-12.js"></script>
+<!-- Data tahun semasa (dan tahun sebelum/selepas) dimuat automatik: data/<tahun>-01.js ... -12.js. Fail yang tiada diabaikan (bulan tunjuk empty state). -->
+<script>
+(function () {
+  window.MONTHS = window.MONTHS || {};
+  var y = new Date().getFullYear();
+  for (var yr = 2026; yr <= y + 1; yr++) for (var m = 1; m <= 12; m++) {
+    var key = yr + '-' + (m < 10 ? '0' : '') + m;
+    if (window.MONTHS[key]) continue;
+    document.write('<script src="data/' + key + '.js"><\/script>');
+  }
+})();
+</script>
 <!-- /Data bulan -->
 <script src="js/config.js"></script>
 <script src="js/store.js"></script>

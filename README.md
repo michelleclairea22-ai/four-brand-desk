@@ -12,6 +12,8 @@ js/config.js          brand, warna, masa post, platform, format
 js/store.js           localStorage (desk:YYYY-MM:*) + kalendar/minggu
 js/app.js             Overview, Content Planner, modal, bell, Undo, Export/Import, Tambah bulan
 data/2026-10.js       Oktober 2026 (124 post = 4 brand x 31 hari, caption kosong)
+data/2026-11.js       November 2026 (120 post = 4 brand x 30 hari, caption kosong)
+data/2026-12.js       Disember 2026 (124 post = 4 brand x 31 hari, caption kosong)
 data/_template.js     template bulan baru
 tools/check-unique.js semakan unik (Node)
 screenshots/          screenshot ujian
