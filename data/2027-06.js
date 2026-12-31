@@ -69,8 +69,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Malam ni, camper disediakan untuk esok.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Time-lapse 15s sediakan camper untuk esok",
+        "Selitkan close-up tangan 3 saat di tengah",
+        "Overlay: \"Sediakan camper untuk esok\"",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -143,8 +144,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Bumbung campertruck dilihat dari sisi.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Gambar tegak bumbung campertruck dari sisi dari paras mata",
+        "Kemaskan ruang dulu, tapi jangan tambah props rekaan",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -217,8 +218,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Pekan pagi, campervan lalu perlahan.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Reel 20s: wide campervan melalui pekan pagi",
+        "Potong ke POV dari tempat duduk penumpang",
+        "Bunyi ambient jalan, waktu pagi, cahaya lembut",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -291,8 +293,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Ikut jalan, bukan ikut jadual.",
       "format": "Carousel/Info",
       "steps": [
-        "Carousel beberapa slide · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Slide gambar arkib sendiri yang sesuai dengan tema ikut jalan bukan ikut jadual",
+        "Satu ayat pendek setiap slide",
+        "Slide akhir tiada teks, gambar wide saja",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -364,8 +367,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Build camper dilihat dari luar, langkah demi langkah.",
       "format": "Story/Thread",
       "steps": [
-        "Story/Thread ringkas · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Story reveal: frame 1 tutup skrin dengan teks \"Build camper dilihat dari luar\"",
+        "Frame 2: tunjuk build camper dilihat dari luar dalam cahaya sisi",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -438,8 +441,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Senja di tepi camper, duduk diam sekejap.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "POV dari dalam camper: buka pintu, kemudian rakam duduk luar camper waktu senja",
+        "Reel 25s, satu aliran tanpa banyak potong",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -512,8 +515,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Ruang kecil campervan waktu malam.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Gambar sudut rendah tunjuk ruang kecil campervan malam",
+        "Cahaya lembut, waktu malam dengan cahaya lampu camper",
         "Suasana pertengahan tahun (umum)",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
@@ -588,8 +591,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Jalan tanpa tergesa, camper ikut rentak sendiri.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Mula dengan close-up tayar atau sisi camper",
+        "Tarik ke shot luas perjalanan camper tanpa tergesa, reel 25s",
+        "Rakam waktu siang, tiada muzik",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -663,8 +667,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Camper untuk semua musim di Borneo.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Gambar camper dari jauh, banyak ruang langit",
+        "Ambil waktu senja",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -737,8 +741,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Kemasan lantai campertruck, dari kasar ke kemas.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Reel 20s: mula dengan wide sudut kerja, lepas tu close-up kemasan lantai campertruck",
+        "Simpan bunyi alat yang asal, tiada muzik",
+        "Overlay: \"Dari tangan ke jalan\"",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -812,8 +817,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Peralatan masak camper disimpan kemas.",
       "format": "Carousel/Info",
       "steps": [
-        "Carousel beberapa slide · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Slide 1: teks \"Simpan peralatan masak camper\" atas gambar camper",
+        "Slide 2–3: urutan gambar simpan peralatan masak camper",
+        "Slide akhir: momen rehat selepas siap",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -886,8 +892,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Laci camper dibuka satu-satu.",
       "format": "Story/Thread",
       "steps": [
-        "Story/Thread ringkas · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Story gambar laci camper satu-satu dengan teks hook",
+        "Frame kedua: POV dari dalam, waktu siang",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -959,8 +965,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Tepi tasik, camper berhenti untuk malam.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "POV dari dalam: pandangan ke luar, kemudian tunjuk camper berhenti tepi tasik",
+        "Reel 15s",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1033,8 +1039,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Detail kecil dalam camper, makna besar di jalan.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Gambar dari belakang camper menghadap jalan",
+        "Plat nombor disembunyikan",
         "Suasana pertengahan tahun (umum)",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
@@ -1108,8 +1114,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Pintu kabinet camper, dibuka dan ditutup berkali-kali.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Mula dengan close-up tangan sedang buat kerja: pintu kabinet camper diuji",
+        "Potong ke time-lapse 15s dalam cahaya siang",
+        "Tutup dengan shot luas bahagian yang siap",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1183,8 +1190,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Car camping: parkir, susun, rehat.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Gambar paras rendah di tepi camper: parkir car camping untuk malam",
+        "Rakam waktu malam dengan cahaya lampu camper",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1257,8 +1264,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Camper sebelum perjalanan, semua sudah tersusun.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Mula dari luar, buka pintu, kemudian POV ke camper sebelum perjalanan",
+        "Reel 25s satu tarikan kalau boleh",
+        "Overlay: \"camper sebelum perjalanan\"",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1333,8 +1341,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Balik dari perjalanan, camper bawa cerita.",
       "format": "Carousel/Info",
       "steps": [
-        "Carousel beberapa slide · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Slide dari arkib perjalanan sendiri: balik dari perjalanan camper",
+        "Selang-seli gambar luas dan dekat",
+        "Trip/lokasi: UNCONFIRMED",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1406,8 +1415,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Perjalanan yang jujur, tanpa perlu laju.",
       "format": "Story/Thread",
       "steps": [
-        "Story/Thread ringkas · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Threads soalan berkaitan tema perjalanan yang jujur",
+        "Lampir satu gambar wide, waktu petang, cahaya keemasan",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1479,8 +1488,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Rangka besi campertruck dikimpal, satu sambungan satu masa.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "POV dari bahu pekerja, rakam rangka besi campertruck dikimpal (pakai safety gear)",
+        "Susun 3 klip: sebelum → sedang dibuat → siap, jumlah 25s",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1553,8 +1562,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Pagi, pintu camper dibuka, udara segar masuk.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Gambar menegak buka pintu camper waktu pagi, camper jadi latar",
+        "Ambil waktu pagi, cahaya lembut",
         "Suasana pertengahan tahun (umum)",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
@@ -1628,8 +1637,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Bahagian depan campertruck, dari dekat.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Reel 15s: close-up dulu bahagian depan campertruck, tarik keluar ke wide",
+        "Rakam waktu pagi, cahaya lembut",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1703,8 +1712,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Jalan berliku, campertruck ikut selekoh perlahan.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Gambar sudut rendah dari belakang camper: campertruck di jalan berliku",
+        "Warna asal, waktu petang, cahaya keemasan",
+        "Teks: \"Jalan terus, pelan-pelan\"",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1779,8 +1789,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Camper bagi ruang untuk rehat di jalan.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Reel 25s: close-up detail camper → wide camper di luar",
+        "Tiga klip saja, potongan perlahan",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1853,8 +1863,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Panel dinding campervan dipasang, ruang mula tertutup.",
       "format": "Carousel/Info",
       "steps": [
-        "Carousel beberapa slide · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Slide 1: wide camper semasa build",
+        "Slide 2–3: close-up panel dinding campervan dipasang, sebelum → selepas",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -1926,8 +1936,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Selimut dalam campervan disusun kemas.",
       "format": "Story/Thread",
       "steps": [
-        "Story/Thread ringkas · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Story 1: klip vertikal susun selimut dalam campervan",
+        "Story 2: poll \"Kamurang setup apa dulu?\"",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -2000,8 +2010,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Ruang simpan atas campervan, dari dekat.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Tiga klip: wide → tengah → detail ruang simpan atas campervan",
+        "Jumlah 20s, gerakan kamera perlahan",
+        "Overlay pada klip kedua: hook",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -2074,8 +2085,8 @@ window.MONTHS['2027-06'] = {
       "hook": "Petang, campervan cari tempat untuk malam.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Gambar wide campervan di waktu petang, camper kecil dalam landskap",
+        "Ambil waktu malam dengan cahaya lampu camper",
         "Suasana pertengahan tahun (umum)",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
@@ -2149,8 +2160,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Jalan yang dipilih sendiri, dengan camper sendiri.",
       "format": "Reel/Video",
       "steps": [
-        "Rakam video pendek · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Time-lapse 20s dari siang ke petang, camper dalam frame",
+        "Overlay akhir: hook dari post ni",
+        "Bunyi angin yang asal",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
@@ -2224,8 +2236,9 @@ window.MONTHS['2027-06'] = {
       "hook": "Kemasan getah pintu camper, supaya rapat bila ditutup.",
       "format": "Photo/Static",
       "steps": [
-        "Poster/gambar statik · fokus campertruck / campervan / car camping",
-        "Tiada spec, harga atau nama tempat direka",
+        "Makro detail: kemasan getah pintu camper, cahaya sisi dari bengkel",
+        "Spec: UNCONFIRMED",
+        "Teks kecil di sudut: \"Kemasan getah pintu camper\"",
         "Tutup lembut: Badax — built for the journey (tiada CTA/harga/WhatsApp)"
       ],
       "times": [
